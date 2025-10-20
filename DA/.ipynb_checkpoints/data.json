@@ -1,0 +1,608 @@
+{
+    "2020": {
+        "total_crime_by_state": {
+            "Andhra Pradesh": {
+                "IPC crime": 188997,
+                "State Level Law": 49108,
+                "Total crime": 238105.0
+            },
+            "Arunachal Pradesh": {
+                "IPC crime": 2244,
+                "State Level Law": 259,
+                "Total crime": 2503.0
+            },
+            "Assam": {
+                "IPC crime": 111558,
+                "State Level Law": 10051,
+                "Total crime": 127609.0
+            },
+            "Bihar": {
+                "IPC crime": 194698,
+                "State Level Law": 62814,
+                "Total crime": 257512.0
+            },
+            "Chhattisgarh": {
+                "IPC crime": 65216,
+                "State Level Law": 37957,
+                "Total crime": 103173.0
+            },
+            "Goa": {
+                "IPC crime": 3393,
+                "State Level Law": 973,
+                "Total crime": 4366.0
+            },
+            "Gujarat": {
+                "IPC crime": 381849,
+                "State Level Law": 317770,
+                "Total crime": 699619.0
+            },
+            "Haryana": {
+                "IPC crime": 103276,
+                "State Level Law": 89119,
+                "Total crime": 192395.0
+            },
+            "Himachal Pradesh": {
+                "IPC crime": 14803,
+                "State Level Law": 5827,
+                "Total crime": 17630.0
+            },
+            "Jharkhand": {
+                "IPC crime": 51033,
+                "State Level Law": 12537,
+                "Total crime": 62530.0
+            },
+            "Karnataka": {
+                "IPC crime": 106350,
+                "State Level Law": 43730,
+                "Total crime": 150080.0
+            },
+            "Kerala": {
+                "IPC crime": 149099,
+                "State Level Law": 405625,
+                "Total crime": 554724.0
+            },
+            "Madhya Pradesh": {
+                "IPC crime": 283881,
+                "State Level Law": 144165,
+                "Total crime": 428046.0
+            },
+            "Maharashtra": {
+                "IPC crime": 394017,
+                "State Level Law": 144986,
+                "Total crime": 539003.0
+            },
+            "Manipur": {
+                "IPC crime": 2349,
+                "State Level Law": 637,
+                "Total crime": 2986.0
+            },
+            "Meghalaya": {
+                "IPC crime": 2871,
+                "State Level Law": 873,
+                "Total crime": 3744.0
+            },
+            "Mizoram": {
+                "IPC crime": 1787,
+                "State Level Law": 502,
+                "Total crime": 2289.0
+            },
+            "Nagaland": {
+                "IPC crime": 1022,
+                "State Level Law": 489,
+                "Total crime": 1511.0
+            },
+            "Odisha": {
+                "IPC crime": 108533,
+                "State Level Law": 25697,
+                "Total crime": 134230.0
+            },
+            "Punjab": {
+                "IPC crime": 49870,
+                "State Level Law": 33005,
+                "Total crime": 82875.0
+            },
+            "Rajasthan": {
+                "IPC crime": 193279,
+                "State Level Law": 67099,
+                "Total crime": 260378.0
+            },
+            "Sikkim": {
+                "IPC crime": 504,
+                "State Level Law": 171,
+                "Total crime": 673.0
+            },
+            "Tamil Nadu": {
+                "IPC crime": 891700,
+                "State Level Law": 485981,
+                "Total crime": 1377661.0
+            },
+            "Telangana": {
+                "IPC crime": 135885,
+                "State Level Law": 11619,
+                "Total crime": 147504.0
+            },
+            "Tripura": {
+                "IPC crime": 4010,
+                "State Level Law": 643,
+                "Total crime": 4653.0
+            },
+            "Uttar Pradesh": {
+                "IPC crime": 355110,
+                "State Level Law": 302815,
+                "Total crime": 657925.0
+            },
+            "Uttarakhand": {
+                "IPC crime": 13812,
+                "State Level Law": 43520,
+                "Total crime": 57332.0
+            },
+            "West Bengal": {
+                "IPC crime": 158060,
+                "State Level Law": 24307,
+                "Total crime": 182367.0
+            },
+            "Chandigarh": {
+                "IPC crime": 2583,
+                "State Level Law": 671,
+                "Total crime": 3254.0
+            },
+            "Delhi": {
+                "IPC crime": 249192,
+                "State Level Law": 16878,
+                "Total crime": 266070.0
+            },
+            "Ladakh": {
+                "IPC crime": 387,
+                "State Level Law": 16,
+                "Total crime": 493.0
+            },
+            "Lakshadweep": {
+                "IPC crime": 107,
+                "State Level Law": 40,
+                "Total crime": 147.0
+            },
+            "Puducherry": {
+                "IPC crime": 6725,
+                "State Level Law": 1215,
+                "Total crime": 7940.0
+            }
+        }
+    },
+    "2021": {
+        "total_crime_by_state": {
+            "Andhra Pradesh": {
+                "IPC crime": 179611,
+                "State Level Law": 42588,
+                "Total crime": 222199.0
+            },
+            "Arunachal Pradesh": {
+                "IPC crime": 2626,
+                "State Level Law": 413,
+                "Total crime": 3039.0
+            },
+            "Assam": {
+                "IPC crime": 119883,
+                "State Level Law": 13356,
+                "Total crime": 133239.0
+            },
+            "Bihar": {
+                "IPC crime": 186006,
+                "State Level Law": 96077,
+                "Total crime": 282992.0
+            },
+            "Chhattisgarh": {
+                "IPC crime": 70519,
+                "State Level Law": 40114,
+                "Total crime": 110633.0
+            },
+            "Goa": {
+                "IPC crime": 2099,
+                "State Level Law": 892,
+                "Total crime": 2991.0
+            },
+            "Gujarat": {
+                "IPC crime": 273056,
+                "State Level Law": 458682,
+                "Total crime": 731738.0
+            },
+            "Haryana": {
+                "IPC crime": 112720,
+                "State Level Law": 93711,
+                "Total crime": 206431.0
+            },
+            "Himachal Pradesh": {
+                "IPC crime": 13041,
+                "State Level Law": 5792,
+                "Total crime": 18633.0
+            },
+            "Jharkhand": {
+                "IPC crime": 47684,
+                "State Level Law": 13081,
+                "Total crime": 60762.0
+            },
+            "Karnataka": {
+                "IPC crime": 115728,
+                "State Level Law": 47969,
+                "Total crime": 163697.0
+            },
+            "Kerala": {
+                "IPC crime": 142643,
+                "State Level Law": 382317,
+                "Total crime": 524960.0
+            },
+            "Madhya Pradesh": {
+                "IPC crime": 304066,
+                "State Level Law": 171852,
+                "Total crime": 475918.0
+            },
+            "Maharashtra": {
+                "IPC crime": 367218,
+                "State Level Law": 173582,
+                "Total crime": 540800.0
+            },
+            "Manipur": {
+                "IPC crime": 2484,
+                "State Level Law": 720,
+                "Total crime": 3200.0
+            },
+            "Meghalaya": {
+                "IPC crime": 2672,
+                "State Level Law": 756,
+                "Total crime": 3948.0
+            },
+            "Mizoram": {
+                "IPC crime": 2467,
+                "State Level Law": 729,
+                "Total crime": 3196.0
+            },
+            "Nagaland": {
+                "IPC crime": 1033,
+                "State Level Law": 445,
+                "Total crime": 1478.0
+            },
+            "Odisha": {
+                "IPC crime": 124956,
+                "State Level Law": 30464,
+                "Total crime": 155420.0
+            },
+            "Punjab": {
+                "IPC crime": 46454,
+                "State Level Law": 27127,
+                "Total crime": 73581.0
+            },
+            "Rajasthan": {
+                "IPC crime": 214552,
+                "State Level Law": 70017,
+                "Total crime": 284569.0
+            },
+            "Sikkim": {
+                "IPC crime": 532,
+                "State Level Law": 196,
+                "Total crime": 724.0
+            },
+            "Tamil Nadu": {
+                "IPC crime": 322852,
+                "State Level Law": 433901,
+                "Total crime": 756353.0
+            },
+            "Telangana": {
+                "IPC crime": 146131,
+                "State Level Law": 12678,
+                "Total crime": 158809.0
+            },
+            "Tripura": {
+                "IPC crime": 4133,
+                "State Level Law": 655,
+                "Total crime": 4788.0
+            },
+            "Uttar Pradesh": {
+                "IPC crime": 357905,
+                "State Level Law": 250177,
+                "Total crime": 608082.0
+            },
+            "Uttarakhand": {
+                "IPC crime": 15704,
+                "State Level Law": 19171,
+                "Total crime": 34875.0
+            },
+            "West Bengal": {
+                "IPC crime": 157498,
+                "State Level Law": 24323,
+                "Total crime": 181821.0
+            },
+            "Chandigarh": {
+                "IPC crime": 2401,
+                "State Level Law": 594,
+                "Total crime": 2995.0
+            },
+            "Delhi": {
+                "IPC crime": 291904,
+                "State Level Law": 14485,
+                "Total crime": 306389.0
+            },
+            "Ladakh": {
+                "IPC crime": 519,
+                "State Level Law": 40,
+                "Total crime": 359.0
+            },
+            "Lakshadweep": {
+                "IPC crime": 89,
+                "State Level Law": 39,
+                "Total crime": 128.0
+            },
+            "Puducherry": {
+                "IPC crime": 3851,
+                "State Level Law": 744,
+                "Total crime": 4595.0
+            }
+        }
+    },
+    "2022": {
+        "total_crime_by_state": {
+            "Andhra Pradesh": {
+                "IPC crime": 158547,
+                "State Level Law": 36737,
+                "Total crime": 195284.0,
+                "Mid-Year Projected Population": 530.3,
+                "Rate of Cognizable Crimes": 368.2,
+                "Chargesheeting Rate": 88.9
+            },
+            "Arunachal Pradesh": {
+                "IPC crime": 2308,
+                "State Level Law": 453,
+                "Total crime": 2761.0,
+                "Mid-Year Projected Population": 15.5,
+                "Rate of Cognizable Crimes": 178.0,
+                "Chargesheeting Rate": 51.9
+            },
+            "Assam": {
+                "IPC crime": 59315,
+                "State Level Law": 9622,
+                "Total crime": 68937.0,
+                "Mid-Year Projected Population": 354.9,
+                "Rate of Cognizable Crimes": 194.5,
+                "Chargesheeting Rate": 34.8
+            },
+            "Bihar": {
+                "IPC crime": 211079,
+                "State Level Law": 136756,
+                "Total crime": 367635.0,
+                "Mid-Year Projected Population": 1255.3,
+                "Rate of Cognizable Crimes": 291.0,
+                "Chargesheeting Rate": 82.5
+            },
+            "Chhattisgarh": {
+                "IPC crime": 73822,
+                "State Level Law": 47243,
+                "Total crime": 121065.0,
+                "Mid-Year Projected Population": 299.5,
+                "Rate of Cognizable Crimes": 404.2,
+                "Chargesheeting Rate": 87.9
+            },
+            "Goa": {
+                "IPC crime": 2711,
+                "State Level Law": 968,
+                "Total crime": 3679.0,
+                "Mid-Year Projected Population": 15.7,
+                "Rate of Cognizable Crimes": 234.5,
+                "Chargesheeting Rate": 81.0
+            },
+            "Gujarat": {
+                "IPC crime": 134600,
+                "State Level Law": 389503,
+                "Total crime": 524103.0,
+                "Mid-Year Projected Population": 709.3,
+                "Rate of Cognizable Crimes": 738.9,
+                "Chargesheeting Rate": 97.2
+            },
+            "Haryana": {
+                "IPC crime": 125435,
+                "State Level Law": 117414,
+                "Total crime": 242849.0,
+                "Mid-Year Projected Population": 299.7,
+                "Rate of Cognizable Crimes": 810.4,
+                "Chargesheeting Rate": 69.3
+            },
+            "Himachal Pradesh": {
+                "IPC crime": 13231,
+                "State Level Law": 5822,
+                "Total crime": 19054.0,
+                "Mid-Year Projected Population": 74.4,
+                "Rate of Cognizable Crimes": 256.0,
+                "Chargesheeting Rate": 87.6
+            },
+            "Jharkhand": {
+                "IPC crime": 48726,
+                "State Level Law": 15633,
+                "Total crime": 64259.0,
+                "Mid-Year Projected Population": 391.4,
+                "Rate of Cognizable Crimes": 164.5,
+                "Chargesheeting Rate": 83.9
+            },
+            "Karnataka": {
+                "IPC crime": 129461,
+                "State Level Law": 51281,
+                "Total crime": 180742.0,
+                "Mid-Year Projected Population": 674.1,
+                "Rate of Cognizable Crimes": 268.1,
+                "Chargesheeting Rate": 77.5
+            },
+            "Kerala": {
+                "IPC crime": 235858,
+                "State Level Law": 218978,
+                "Total crime": 454836.0,
+                "Mid-Year Projected Population": 356.8,
+                "Rate of Cognizable Crimes": 1274.8,
+                "Chargesheeting Rate": 97.5
+            },
+            "Madhya Pradesh": {
+                "IPC crime": 298578,
+                "State Level Law": 190388,
+                "Total crime": 488966.0,
+                "Mid-Year Projected Population": 858.9,
+                "Rate of Cognizable Crimes": 569.3,
+                "Chargesheeting Rate": 91.7
+            },
+            "Maharashtra": {
+                "IPC crime": 374038,
+                "State Level Law": 182974,
+                "Total crime": 557012.0,
+                "Mid-Year Projected Population": 1257.4,
+                "Rate of Cognizable Crimes": 443.0,
+                "Chargesheeting Rate": 82.7
+            },
+            "Manipur": {
+                "IPC crime": 3029,
+                "State Level Law": 885,
+                "Total crime": 3913.0,
+                "Mid-Year Projected Population": 32.0,
+                "Rate of Cognizable Crimes": 122.2,
+                "Chargesheeting Rate": 28.2
+            },
+            "Meghalaya": {
+                "IPC crime": 2914,
+                "State Level Law": 711,
+                "Total crime": 3625.0,
+                "Mid-Year Projected Population": 33.3,
+                "Rate of Cognizable Crimes": 109.0,
+                "Chargesheeting Rate": 56.0
+            },
+            "Mizoram": {
+                "IPC crime": 3587,
+                "State Level Law": 546,
+                "Total crime": 4133.0,
+                "Mid-Year Projected Population": 12.3,
+                "Rate of Cognizable Crimes": 336.0,
+                "Chargesheeting Rate": 83.1
+            },
+            "Nagaland": {
+                "IPC crime": 1008,
+                "State Level Law": 584,
+                "Total crime": 1592.0,
+                "Mid-Year Projected Population": 22.2,
+                "Rate of Cognizable Crimes": 71.8,
+                "Chargesheeting Rate": 71.7
+            },
+            "Odisha": {
+                "IPC crime": 143414,
+                "State Level Law": 34776,
+                "Total crime": 178190.0,
+                "Mid-Year Projected Population": 460.8,
+                "Rate of Cognizable Crimes": 386.7,
+                "Chargesheeting Rate": 81.3
+            },
+            "Punjab": {
+                "IPC crime": 43738,
+                "State Level Law": 29887,
+                "Total crime": 73625.0,
+                "Mid-Year Projected Population": 306.0,
+                "Rate of Cognizable Crimes": 240.6,
+                "Chargesheeting Rate": 77.6
+            },
+            "Rajasthan": {
+                "IPC crime": 236090,
+                "State Level Law": 76714,
+                "Total crime": 312894.0,
+                "Mid-Year Projected Population": 804.4,
+                "Rate of Cognizable Crimes": 388.8,
+                "Chargesheeting Rate": 60.6
+            },
+            "Sikkim": {
+                "IPC crime": 549,
+                "State Level Law": 270,
+                "Total crime": 910.0,
+                "Mid-Year Projected Population": 6.8,
+                "Rate of Cognizable Crimes": 113.7,
+                "Chargesheeting Rate": 66.7
+            },
+            "Tamil Nadu": {
+                "IPC crime": 193913,
+                "State Level Law": 279543,
+                "Total crime": 473456.0,
+                "Mid-Year Projected Population": 767.1,
+                "Rate of Cognizable Crimes": 617.2,
+                "Chargesheeting Rate": 77.5
+            },
+            "Telangana": {
+                "IPC crime": 151849,
+                "State Level Law": 13981,
+                "Total crime": 165830.0,
+                "Mid-Year Projected Population": 379.5,
+                "Rate of Cognizable Crimes": 436.9,
+                "Chargesheeting Rate": 79.7
+            },
+            "Tripura": {
+                "IPC crime": 3653,
+                "State Level Law": 879,
+                "Total crime": 4532.0,
+                "Mid-Year Projected Population": 41.2,
+                "Rate of Cognizable Crimes": 110.1,
+                "Chargesheeting Rate": 75.9
+            },
+            "Uttar Pradesh": {
+                "IPC crime": 401787,
+                "State Level Law": 351888,
+                "Total crime": 753675.0,
+                "Mid-Year Projected Population": 2340.9,
+                "Rate of Cognizable Crimes": 322.0,
+                "Chargesheeting Rate": 79.2
+            },
+            "Uttarakhand": {
+                "IPC crime": 16967,
+                "State Level Law": 17640,
+                "Total crime": 34607.0,
+                "Mid-Year Projected Population": 115.6,
+                "Rate of Cognizable Crimes": 299.4,
+                "Chargesheeting Rate": 83.1
+            },
+            "West Bengal": {
+                "IPC crime": 156503,
+                "State Level Law": 24036,
+                "Total crime": 180539.0,
+                "Mid-Year Projected Population": 987.6,
+                "Rate of Cognizable Crimes": 182.8,
+                "Chargesheeting Rate": 90.8
+            },
+            "Chandigarh": {
+                "IPC crime": 2941,
+                "State Level Law": 717,
+                "Total crime": 3658.0,
+                "Mid-Year Projected Population": 12.2,
+                "Rate of Cognizable Crimes": 299.1,
+                "Chargesheeting Rate": 62.6
+            },
+            "Delhi": {
+                "IPC crime": 300429,
+                "State Level Law": 19845,
+                "Total crime": 320273.0,
+                "Mid-Year Projected Population": 211.0,
+                "Rate of Cognizable Crimes": 1518.2,
+                "Chargesheeting Rate": 34.1
+            },
+            "Ladakh": {
+                "IPC crime": 439,
+                "State Level Law": 39,
+                "Total crime": 478.0,
+                "Mid-Year Projected Population": 3.0,
+                "Rate of Cognizable Crimes": 159.9,
+                "Chargesheeting Rate": 62.6
+            },
+            "Lakshadweep": {
+                "IPC crime": 64,
+                "State Level Law": 33,
+                "Total crime": 97.0,
+                "Mid-Year Projected Population": 0.7,
+                "Rate of Cognizable Crimes": 140.6,
+                "Chargesheeting Rate": 78.0
+            },
+            "Puducherry": {
+                "IPC crime": 3237,
+                "State Level Law": 1321,
+                "Total crime": 4558.0,
+                "Mid-Year Projected Population": 16.2,
+                "Rate of Cognizable Crimes": 281.2,
+                "Chargesheeting Rate": 92.3
+            }
+        }
+    }
+}
